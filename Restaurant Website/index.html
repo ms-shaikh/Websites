@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Flavor Cousin</title>
+	<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+	<header class="navbar">
+		<div class="logo">
+			<img src="images/logo.png" alt="Logo">
+		</div>
+		<section id="nav_cta">
+			<nav id="links_cta">
+				<a href="index.html">Home</a>
+				<a href="#about_sec">About</a>
+				<a href="menu.html">Menu</a>
+				<a href="contact.html">Contact</a>
+			</nav> 
+			<div class="menu_bar">
+				<svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+               <path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h10"/>
+           </svg>
+
+			</div>
+			<button class="primary_btn" onclick="location.href='index.html#reservation_sec'">Book Table</button>
+		</section>
+	</header>
+
+	<section class="hero">
+		<section class="hero_cta">
+			<article class="hero_text">
+			    <h1 class="hero_font">Flavor Cousin</h1>
+			    <p>Experience fine dining with a touch of elegance</p>
+		    </article>
+		    <div class="hero_btns">
+		    	<button class="primary_btn" onclick="location.href='#reservation_sec'">Book Table</button>
+		    	<button class="secondery_btn"  onclick="location.href='menu.html'">Explore menu</button>
+		    </div>
+
+		</section>
+		<div class="hero_image">
+			<img src="images/pexels-flodahm-541216 2.png" alt="Image">
+		</div>
+	</section>
+		<section id="about_sec">
+		<section class="about_sec_hero">
+			<div class="about_sec_hero_image">
+				<img src="images/man 2.png" alt="Image">
+			</div>
+			<article class="about_sec_text">
+				<h1>About us</h1>
+				<p>
+					Our restaurant is dedicated to bringing people together through delicious food and exceptional hospitality. Every dish is carefully crafted using quality ingredients and authentic recipes to deliver unforgettable flavors. From comforting classics to signature specialties, there's something for everyone to enjoy. Relax, savor every bite, and let us create a dining experience you'll want to return to again and again.
+                    <br><br>
+					Our restaurant is dedicated to bringing people together through delicious food and exceptional hospitality. Every dish is carefully crafted using quality ingredients and authentic recipes to deliver unforgettable flavors. From comforting classics to signature specialties, there's something for everyone to enjoy. Relax, savor every bite, and let us create a dining experience you'll want to return to again and again.
+				</p>
+			</article>
+		</section>
+		<section class="about_sec_display">
+			<img src="images/pizza-329523_1920 2.png">
+			<img src="images/Restaurant 1.png" width="640px" height="432px">
+			<img src="images/pexels-pixabay-262978 3.png">
+			<div class="about_sec_display_info">
+				<h3>Restaurant Opening time </h3>
+				<h5>Mon - Fri: 12pm - 10pm</h5>
+				<h5>Saturday: 11am - 10pm</h5>
+				<h5>Sunday:   11am - 11pm</h5>
+			</div>
+		</section>
+	</section>
+
+		<section id="reservation_sec">
+		<h2>Table Reservation </h2>
+		<section class="image__form">
+			<div class="reservation_image">
+				<img src="images/Restaurant 1.png">
+			</div>
+			<div class="reservation_form">
+				<div class="_title">
+					<h5>Flavor Cousin</h5>
+					<h3>Book A Table online</h3>
+				</div>
+				<form id="reservation_form" method="get" action="#" >
+                    <input type="text" id="user_name" name="user_name" placeholder="Your Name" required>
+                    <input type="email" id="user_email" name="user_email" placeholder="Email ID" required>
+                    <input type="datetime-local" id="date_time" name="date_time" required>
+                    <input type="number" id="number_people" name="number_people" placeholder="Enter No. of People" required>
+                    <textarea id="special_request" name="special_request" placeholder="Any special request"></textarea>
+                    <input type="button" value="Book Table" class="Book_btn" onclick="submitForm()">
+                </form>
+				
+			</div>
+		</section>
+	</section>
+
+
+	
+
+		<footer>
+		<section class="footer_contant">
+			<section class="footer_cta">
+			    <h4>Email us</h4>
+			    <form>
+			    	<textarea name="user_comment"></textarea>
+			    	<input type="button" value="Send" class="footer_btn">
+			    </form>
+		    </section>
+		    <nav class="links_cta">
+				<a href="index.html">Home</a>
+				<a href="index.html#about_sec">About</a>
+				<a href="menu.html">Menu</a>
+				<a href="contact.html">Contact</a>
+			</nav> 
+		    <section class="footer_icon">
+			    <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24">
+                   <path fill="currentColor" fill-rule="evenodd" d="M3 8a5 5 0 0 1 5-5h8a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H8a5 5 0 0     1-5-5V8Zm5-3a3 3 0 0 0-3 3v8a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3V8a3 3 0 0 0-3-3H8Zm7.597 2.214a1 1 0 0 1 1-1h.01a1 1 0 1 1     0 2h-.01a1 1 0 0 1-1-1ZM12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm-5 3a5 5 0 1 1 10 0 5 5 0 0 1-10 0Z" clip-rule="evenodd"/>
+                </svg>
+                <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                   <path fill-rule="evenodd" d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z" clip-rule="evenodd"/>
+               </svg>
+               <svg class="w-6 h-6 text-gray-800 dark:text-white" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+                   <path d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"/>
+               </svg>
+
+
+
+		     </section> 
+		</section>
+		<article class="copy_text">
+			<p><span>Copyright©2024</span>Designed by website</p>
+		</article>
+	</footer>
+
+</body>
+<script src="main.js"> </script>
+</html>

@@ -1,0 +1,495 @@
+@import url('https://fonts.googleapis.com/css2?family=Italianno&display=swap');
+/*font-family:"Italianno", cursive;*/
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+/* font-family: "Playfair Display", serif;*/
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+/*font-family:"Noto Sans", sans-serif;*/
+html {
+    scroll-behavior: smooth;
+}
+
+*{
+	padding: 0;
+	margin: 0;
+	transition: all 0.2s ease-in-out;
+}
+:root{
+	--primary:#B80000;
+	--secondery:#A50000;
+	--accent:#FFD700;
+	--black:#1F0000;
+	--white:#FCFCFC;
+	--background:#F5F5DC;
+	--cart:#E6E6FA;
+	--cart2:#FFC107;
+}
+
+.hero_font{
+	font-family:"Italianno", cursive;
+	font-size: 80px;
+	line-height: 88px;
+	color: var(--primary);
+}
+h1{
+	font-family: "Playfair Display", serif;
+	font-size: 88px;
+	line-height: 112px;
+	font-weight: bolder;
+	color: var(--black);
+}
+h2{
+	font-family: "Playfair Display", serif;
+	font-size: 67px;
+	line-height: 88px;
+	font-weight: bold;
+	color: var(--black);
+}
+h3{
+	font-family: "Playfair Display", serif;
+	font-size: 50px;
+	line-height: 64px;
+	font-weight: lighter;
+	color: var(--black);
+}
+h4{
+	font-family: "Playfair Display", serif;
+	font-size: 38px;
+	line-height: 48px;
+	font-weight:normal;
+	color: var(--black);
+}
+h5{
+	font-family:"Noto Sans", sans-serif;
+	font-size: 29px;
+	line-height: 40px;
+	font-weight:normal;
+	color: var(--black);
+}
+h6{
+	font-family:"Noto Sans", sans-serif;
+	font-size: 22px;
+	line-height: 24px;
+	font-weight:bold;
+	color: var(--black);
+}
+
+p{
+	font-family:"Noto Sans", sans-serif;
+	font-size: 16px;
+	line-height: 20px;
+	font-weight:normal;
+	text-align: justify;
+	color: var(--black);
+}
+a{
+	font-family:"Noto Sans", sans-serif;
+	font-size: 16px;
+	line-height: 20px;
+	font-weight:normal;
+	color: var(--black);
+	text-decoration: none;
+}
+button{
+	font-family:"Noto Sans", sans-serif;
+	padding: 8px 16px;
+	border-radius: 20px;
+	cursor: pointer;
+	font-size: 16px;
+	line-height: 20px;
+	font-weight:bold;
+}
+.primary_btn{
+	background-color: var(--primary);
+	border: none;
+	box-shadow: 1px 4px 8px var(--black);
+	color: var(--white);
+}
+
+.secondery_btn{
+	background: transparent;
+	border: 2px solid var(--black);
+	color: var(--black);
+}
+
+/*..................................................................................................................home page...........................................................*/
+/*...............................................................header.start....................................................*/
+.navbar{
+	display:flex;
+	align-items: center;
+	justify-content:space-between;
+	padding: 8px 16px;
+	background-color: var(--background);
+}
+#nav_cta{
+	display:flex;
+	align-items: center;
+	justify-content:center;
+	gap: 48px;
+}
+#links_cta{
+	display: flex;
+	gap: 64px;
+}
+#links_cta a:hover{
+	color: var(--primary);
+	
+}
+.menu_bar svg{
+	display: none;
+}
+/*...............................................................header.End....................................................*/
+
+/*...............................................................hero......................................................*/
+.hero{
+	margin: 64px 0 0 0;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 40px;
+}
+.hero_cta{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 64px;
+}
+.hero_text{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+.hero_btns{
+	display: flex;
+	gap: 64px;
+}
+/*...............................................................hero.End....................................................*/
+
+/*...............................................................about......................................................*/
+#about_sec{
+	margin: 256px 24px 0 24px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 112px;
+}
+.about_sec_hero{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap:100px ;
+}
+    .about_sec_hero_image{
+    	background-color: var(--background);
+    	width: 704px;
+    	height: 800px;
+    	display: flex;
+    	align-items: center;
+    	justify-content: center;
+    }
+
+
+    .about_sec_text{
+    	flex: 1;
+    	display: flex;
+    	flex-direction: column;
+    	align-items: center;
+    	justify-content: center;
+    	gap: 64px;
+    	width: 600px;
+    }
+    .about_sec_text p{
+    	width: 600px;
+    }
+.about_sec_display{
+	margin: 128px 64px 64px 64px;
+	display: grid;
+	grid-template-columns: repeat(2, 640px);
+	grid-template-rows: repeat(2, 1fr);
+	gap:32px;
+}
+
+   .about_sec_display_info{
+   	display: flex;
+   	flex-direction: column;
+   	align-items: center;
+   	justify-content: center;
+   	gap: 32px;
+   }
+   .about_sec_display_info h3{
+   	color: var(--primary);
+   }
+/*...............................................................about.End....................................................*/
+
+/*...............................................................reservation_sec......................................................*/
+#reservation_sec{
+	margin: 256px 8px 0 8px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 128px;
+}
+.image__form{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 0;
+}
+.reservation_form{
+	background-color: var(--black);
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 752px;
+	height: 560px;
+
+}
+#reservation_sec h5{
+	color: var(--primary);
+	font-family:"Italianno", cursive;
+}
+#reservation_sec h3{
+	color: var(--white);
+}
+#reservation_sec form{
+	width: 704px;
+	height: 368px;
+	display: grid;
+	grid-template-columns: repeat(2, 328px);
+	grid-template-rows: repeat(4, 1fr);
+   column-gap:24px;	
+}
+#reservation_sec input[type="text"] , input[type="email"],input[type="number"] , input[type="datetime-local"]{
+	width: 288px;
+	height: 64px;
+	padding:0 24px;
+}
+#reservation_sec textarea{
+	grid-column:1/2;
+	grid-row: 3;
+	padding: 24px;
+	width: 656px;
+	height: 80px;
+}
+.Book_btn{
+	grid-column:1/2;
+	grid-row:4;
+	width: 704px;
+	height: 64px;
+	background-color: var(--accent);
+	font-family:"Noto Sans", sans-serif;
+	font-size: 22px;
+	line-height: 24px;
+	font-weight:bold;
+	color: var(--black);
+
+
+}
+/*...............................................................reservation_sec.End....................................................*/
+
+/*...............................................................footer_sec......................................................*/
+.footer_btn{
+	width: 424px;
+	height: 32px;
+	font-family:"Noto Sans", sans-serif;
+	font-size: 22px;
+	line-height: 24px;
+	color: var(--black);
+	background-color: var(--accent);
+	border: none;
+}
+footer{
+	margin: 256px 0 0 0;
+	padding: 0 16px;
+   display: flex;
+	flex-direction: column;
+	gap: 64px;
+	background-color: var(--black);
+}
+.footer_contant{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+footer a{
+	color: var(--white);
+}
+.footer_cta h4{
+	color: var(--primary);
+}
+.footer_cta form{
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+}
+.footer_cta textarea{
+	width: 424px;
+	height: 64px;
+}
+.footer_icon {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 40px;
+}
+.footer_icon svg{
+	color: var(--white);
+	height: 24px;
+	width: auto;
+ 
+}
+.copy_text span{
+	color: var(--accent);
+}
+.copy_text p{
+	color: var(--white);
+	text-align: center;
+}
+/*...............................................................footer_sec.End....................................................*/
+
+/*..................................................................................................................home page.End..........................................................*/
+
+/*..................................................................................................................menu page...........................................................*/
+.Menu{
+	margin: 256px 0 0 0;
+}
+.filter_name{
+	text-align: center;
+}
+
+.filter_btn{
+    border-radius: 0;
+    background-color: transparent; 
+    border: none; 
+    padding: 8px 16px; 
+    cursor: pointer; 
+   transition: border-bottom 0.2s ease-in-out;
+}
+.filter_btn.active {
+    border-bottom: 2px solid red; 
+}
+.menu_items{
+	margin: 128px 0 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(472px, 1fr));
+    column-gap: 32px;
+   row-gap: 64px;
+}
+
+.items{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+.item_description{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+}
+.item_description p{
+	font-size: 14px;
+	line-height: 18px;
+}
+.item_price{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 40px;
+}
+.item_description hr{
+	width: 320px;
+}
+.hide{
+	display: none;
+}
+
+/*........................................................................................Contact page.................................................*/
+.main_frame{
+	margin: 256px 32px 0 32px;
+	display: flex;
+	align-items: center;
+	justify-content: space-evenly;
+	gap: 64px;
+}
+.form_sec{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	gap: 32px;
+
+}
+.form_article{
+	}
+.form_article h5{
+	color: var(--primary);
+}
+.form_article p{
+	width: 520px;
+	text-align: justify;
+}
+.submit_btn{
+	padding: 16px 40px;
+	border-radius: 20px;
+	background-color: var(--secondery);
+	color: var(--white);
+	font-family:"Noto Sans", sans-serif;
+	font-size: 22px;
+	line-height: 24px;
+	border: none;
+
+}
+.form_sec form{
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: center;
+	gap: 16px;
+}
+.main_frame .form_sec input[type="email"],input[type="text"]{
+	width: 544px;
+	height: 80px;
+	padding: 0;
+	text-align: center;
+	border-radius: 20px;
+	border: 1px solid var(--black);
+}
+.form_sec textarea{
+	height: 336px;
+	width: 544px;
+	text-align: center;
+	border-radius: 10px;
+}
+
+.contact_details{
+	display: flex;
+	flex-direction: column;
+	align-items: start;
+	justify-content: center;
+	gap: 32px;
+	box-shadow: 2px 2px 32px var(--black);
+	padding: 32px;
+
+}
+.contact_details svg{
+	height:64px;
+	width: auto;
+}
+.contact_info{
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 16px;
+}
+
+
+ .data_dispaly{
+	margin: 256px 0 0 0;
+ }
